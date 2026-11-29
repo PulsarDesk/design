@@ -10,6 +10,8 @@ indigo + cyan, Space Grotesk / Hanken Grotesk / JetBrains Mono, pulse-ring logo.
 | `hero-desktop` | `pulsar-desktop` → `.github/assets/hero.png` |
 | `hero-mobile` | `pulsar-mobile` → `.github/assets/hero.png` |
 | `hero-relay` | `relay` → `.github/assets/hero.png` |
+| `hero-embedded` | `pulsar-embedded` → `.github/assets/hero.png` |
+| `feat-e-client`, `feat-e-host` | pulsar-embedded `.github/assets/` |
 | `hero-core`, `hero-proto`, `hero-web`, `hero-design` | `.github/assets/hero.png` in that repo |
 | `steps` | `steps.png` (desktop, mobile, org profile) |
 | `stats` | `stats.png` (desktop, org profile) |
@@ -22,6 +24,8 @@ indigo + cyan, Space Grotesk / Hanken Grotesk / JetBrains Mono, pulse-ring logo.
 
 1. Put the app screenshots the banners embed into `img/` (git-ignored):
    - from `pulsar-desktop/docs/screenshots/`: `connect-dark.png`, `gaming-light.png`
+   - from `pulsar-embedded` (`cargo run -p pulsar-console-ui --example snapshots --release`): `11_home_hosts.png` → `ps5-home.png`,
+     `08_split_setup.png` → `ps5-split.png`
    - from `pulsar-mobile/docs/screenshots/`: `connect.png`, `game-mode.png`, `my-device.png`, renamed with an
      `m-` prefix (`m-connect.png`, ...)
 2. From a folder with Playwright installed (e.g. `website/`): `node ../design/readme-assets/render.mjs [id ...]`

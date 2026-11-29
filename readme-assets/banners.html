@@ -83,6 +83,24 @@ h1 .grad{background:linear-gradient(95deg,#a9a6ff 0%,#7d7aff 35%,#5fe0f5 100%);-
   <div class="win" style="width:860px;left:740px;top:300px"><div class="bar"><b></b><b></b><b></b></div><img src="img/connect-dark.png"></div>
 </section>
 
+<!-- ========== EMBEDDED (PS5) HERO ========== -->
+<section id="hero-embedded" style="width:1600px;height:800px">
+  <div class="rings" style="width:1200px;height:1200px;left:-420px;top:-200px"><i></i><i></i><i></i><i></i></div>
+  <div style="position:absolute;left:88px;top:110px;width:620px;display:flex;flex-direction:column;gap:28px">
+    <div class="brand"><svg><use href="#mark"/></svg>Pulsar for PS5</div>
+    <h1 style="font-size:84px">Your PC,<br><span class="grad">on your PS5.</span></h1>
+    <p class="sub">Play your PC's games on the TV with your DualSense, split the screen between four computers, or share the PS5 itself. Free and open source.</p>
+    <div class="pills"><span class="pill">Jailbroken PS5</span><span class="pill c">4K · 120 fps</span><span class="pill i">HDR10</span><span class="pill">Split screen</span></div>
+  </div>
+  <div class="tv" style="width:760px;left:800px;top:70px;transform:rotate(-2deg);opacity:.92"><img src="img/ps5-split.png"></div>
+  <div class="tv" style="width:820px;left:720px;top:330px;z-index:2"><img src="img/ps5-home.png"></div>
+  <style>
+    .tv{position:absolute;border-radius:14px;padding:10px;background:#05060c;
+      box-shadow:0 0 0 1px rgba(255,255,255,.10),0 40px 90px -20px rgba(0,0,0,.75),0 0 80px -20px rgba(91,87,224,.45)}
+    .tv img{display:block;width:100%;border-radius:6px}
+  </style>
+</section>
+
 <!-- ========== MOBILE HERO ========== -->
 <section id="hero-mobile" style="width:1600px;height:800px">
   <div class="rings" style="width:1300px;height:1300px;right:-300px;top:-250px"><i></i><i></i><i></i><i></i></div>
@@ -285,6 +303,22 @@ const FEATS = {
     ['shield-check', 'Two-factor codes', 'TOTP for any access mode'],
     ['route', 'Direct first', 'Relay only when it has to'],
     ['server', 'Your own server', 'Self-host the relay'],
+  ]],
+  'feat-e-client': ['cy', 'On the PS5', 'Your PC games, <span class="grad">on the big screen.</span>', 'Connect to any Pulsar computer from the couch, with the controller in your hand.', [
+    ['monitor-play', '4K · 120 fps', 'HEVC or H.264, the TV’s own mode'],
+    ['sun', 'HDR10', 'Brightness to taste, SDR when not'],
+    ['layout-grid', 'Split screen', 'Two or four computers at once'],
+    ['sparkles', 'FSR upscaling', 'AMD FidelityFX on the PS5 GPU'],
+    ['gamepad-2', 'Your DualSense', 'Touchpad, motion, triggers, rumble'],
+    ['keyboard', 'Keyboard & mouse', 'Plug them into the PS5'],
+  ]],
+  'feat-e-host': ['in', 'Share the PS5', 'Play the PS5 <span class="grad">from anywhere.</span>', 'Turn the console into a Pulsar host and reach it from a PC, a phone or another PS5.', [
+    ['cpu', 'Hardware encoder', 'The console’s own HEVC, 60 fps'],
+    ['volume-2', 'Game sound', 'Opus, low delay'],
+    ['gamepad', 'Virtual controllers', 'DualSense, keyboard and mouse'],
+    ['user-check', 'You approve', 'Allow or deny, passwords, 2FA'],
+    ['lock-keyhole', 'Always encrypted', 'End to end, every session'],
+    ['shield-check', 'Signed updates', 'Checked before anything installs'],
   ]],
   'feat-m-control': ['in', 'Control a computer', 'Your PC, <span class="grad">at your fingertips.</span>', 'Built for touch, with everything a mouse and keyboard can do.', [
     ['mouse-pointer-click', 'Mouse or touch mode', 'Trackpad cursor or tap to click'],
