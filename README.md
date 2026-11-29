@@ -17,7 +17,8 @@
 
 > [!TIP]
 > **Looking for the app?** Get **[Pulsar Desktop](https://github.com/PulsarDesk/pulsar-desktop)** (Windows, macOS,
-> Linux) or **[Pulsar Mobile](https://github.com/PulsarDesk/pulsar-mobile)** (Android).
+> Linux) or **[Pulsar Mobile](https://github.com/PulsarDesk/pulsar-mobile)** (Android), or
+> **[Pulsar for PS5](https://github.com/PulsarDesk/pulsar-embedded)** (a jailbroken PS5).
 
 ## 🎨 The Pulsar look
 
@@ -97,6 +98,7 @@ abusive issues may be closed or removed. Commits follow [Conventional Commits](h
 |---|---|---|
 | 🖥️ | [**Pulsar Desktop**](https://github.com/PulsarDesk/pulsar-desktop) | Pulsar for Windows, macOS and Linux |
 | 📱 | [**Pulsar Mobile**](https://github.com/PulsarDesk/pulsar-mobile) | Pulsar for Android phones, tablets and TVs |
+| 🎮 | [**Pulsar for PS5**](https://github.com/PulsarDesk/pulsar-embedded) | Pulsar on a jailbroken PS5, as a client and a host (TVs planned) |
 | 🌐 | [**Website**](https://github.com/PulsarDesk/web) | [pulsardesk.com](https://pulsardesk.com) |
 
 ## 📄 License
